@@ -1,0 +1,24 @@
+{
+  "name": "festflow-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed": "node modules/m2-catalogue/seed/seedData.js",
+    "seed:reset": "node modules/m2-catalogue/seed/seedData.js --reset"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
