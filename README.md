@@ -15,11 +15,11 @@ How the modules connect, and every endpoint, are in **[API_CONTRACT.md](API_CONT
 
 | # | Member | Module | Backend folder | Frontend folder |
 |---|---|---|---|---|
-| M1 | Prince | Login / roles + My Registrations | `backend/modules/m1-auth` | `frontend/src/modules/m1-auth` |
-| M2 | Shayam | Event Catalogue (+ CSV seeding) | `backend/modules/m2-catalogue` | `frontend/src/modules/m2-catalogue` |
-| M3 | Abhishek | Event Detail & Register (capacity, clash, team-size rules) | `backend/modules/m3-registration` | `frontend/src/modules/m3-registration` |
-| M4 | Diksha | Organiser Dashboard + AI event writer | `backend/modules/m4-organiser` | `frontend/src/modules/m4-organiser` |
-| M5 | Khushi | Check-in Desk + FestBot (AI) | `backend/modules/m5-checkin-festbot` | `frontend/src/modules/m5-checkin-festbot` |
+| M1 | _name_ | Login / roles + My Registrations | `backend/modules/m1-auth` | `frontend/src/modules/m1-auth` |
+| M2 | _name_ | Event Catalogue (+ CSV seeding) | `backend/modules/m2-catalogue` | `frontend/src/modules/m2-catalogue` |
+| M3 | _name_ | Event Detail & Register (capacity, clash, team-size rules) | `backend/modules/m3-registration` | `frontend/src/modules/m3-registration` |
+| M4 | _name_ | Organiser Dashboard + AI event writer | `backend/modules/m4-organiser` | `frontend/src/modules/m4-organiser` |
+| M5 | _name_ | Check-in Desk + FestBot (AI) | `backend/modules/m5-checkin-festbot` | `frontend/src/modules/m5-checkin-festbot` |
 | all | shared | App shell, DB, errors, time, LLM client, theme | `backend/core`, `backend/server.js` | `frontend/src/core`, `App.jsx`, `index.css` |
 
 Each module folder has its own `README.md` listing what it owns, what it provides and what it needs from the others.

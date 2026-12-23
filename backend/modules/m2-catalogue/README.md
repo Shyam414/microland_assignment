@@ -1,6 +1,6 @@
 # M2: Event Catalogue (+ CSV seeding)
 
-**Owner:** shyam
+**Owner:** _name_
 
 | Side | Files |
 |---|---|
